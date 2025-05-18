@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+:root {
+    --bg:radial-gradient(at bottom right, #32577a 25%, #05363b 55%, #000000 90%);
+    --tablaColor: #32577a;
+    --tablaColorShadow:rgba(95, 95, 95, 0.88);
+    --shadow:0.5em 0.5em 0.5em rgba(0, 0, 0, 0.589) ;
+}
+
+/* Estilos fondo */
+
+/* Background */
+
+#background, #stars {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -9999; 
+}
+    
+#background {
+    background: var(--bg); 
+}

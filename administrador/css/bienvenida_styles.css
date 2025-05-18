@@ -1,0 +1,81 @@
+/* BIENVENIDA  */
+
+
+.ctn-welcome {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+    /* background-image: linear-gradient(30deg, #00def3 0, #00bcd7 16.67%, #0097b2 33.33%, #016e86 50%, #1a4859 66.67%, #192a34 83.33%, #0f1215 100%); */
+    background:#212121;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.598);
+}
+
+
+.logo-welcome {
+    width: 200px;
+    margin: 20px;
+}
+
+.title-welcome {
+    font-weight: 400;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+.title-welcome b {
+    color: white;
+}
+
+
+.close-sesion {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    display: block;
+    padding: 20px;
+    margin-top: 40px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.close-sesion:hover {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+}
+
+
+
+/* RESPONSIVE */
+
+
+@media screen and (max-width: 800px) {
+
+    .ctn-text {
+        display: none;
+    }
+
+    .ctn-form {
+        margin: auto;
+        width: 100%;
+        background: rgb(2,120,30);
+        background: linear-gradient(90deg, rgba(2,120,30,1) 0%, rgba(13,159,56,1) 0%, rgba(43,167,99,1) 14%, rgba(50,175,111,1) 49%, rgba(54,183,116,1) 59%, rgba(50,170,109,1) 90%);
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .title-welcome {
+        font-weight: 400;
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+}

@@ -1,0 +1,229 @@
+:root {
+  --z-back:-10;
+  --z-Normal:1;
+  --z-Superior:10;
+  --z-Fixed:100;
+  --z-container:1000;
+}
+
+:root {
+  --Color-Menu:rgba(55, 55, 59, 0.986);
+  --Color-hover:#4e4c5c;
+  --Text-bck-shadow:2px 2px 2px black, 2px -2px 2px black, -2px 2px 2px black, -2px -2px 2px black;
+  --Color-User-page:rgba(46, 46, 46, 0.897);
+  --Color-BG-sections:#626262;
+  --Color-text-section-examples: #23212e ;
+  --color-page:#f0f0f0;
+  --shadow:0.5em 0.5em 0.5em rgba(0, 0, 0, 0.589) ;
+  --shadow-content-promove: 0.5em 0.5em 0.5em rgba(218, 218, 218, 0.589) ;
+  --Border-bootom-white:2px solid rgba(228, 228, 228, 0.924) ;
+  --Color-BG-Public-User:#979797;
+  /* Buy Variables css */
+  --Col-Background: rgba(221, 221, 221, 0.315) ;
+  --Shadow-CTG: 0 4px 3px rgba(0, 0, 0, 0.5) ;
+  /* Catalogo Variables css */
+  --Separation-aside: 5px solid #f1f1f1 ;
+  /* Login Regist Variables */
+  --color-formulario: rgba(51, 51, 51, 0.61);
+  --color-lineas: rgba(255, 255, 255, 0.959);
+  /* Variables Pago */
+  --color-fondo: repeating-linear-gradient(skyblue 0, skyblue 5px, orange 5px, orange 10px);
+  --color-sombra: 0 10px 10px 0 rgba(90, 116, 148, 0.3);
+  --sombras: rgba(0, 0, 0, 0.3);
+}
+
+* {
+  color: white;
+}
+
+/* Inicio de Sass --------------------------------------------------------- */
+.container-form {
+  width: 90%;
+  height: 90vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  -webkit-transition: all .5s ease-out;
+  transition: all .5s ease-out;
+  /* ventana inicio/regis */
+}
+
+.container-form .welcome-back {
+  /* Acomodo */
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+}
+
+.container-form .message {
+  padding: 1 rem;
+}
+
+.container-form .message h2 {
+  font-size: 1.7rem;
+  padding: 1rem 0;
+}
+
+.container-form .message button {
+  padding: 1rem;
+  font-weight: 400;
+  background-color: var(--Color-Menu);
+  border-radius: 2rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: .9rem;
+  margin-top: 2rem;
+  -webkit-transition: all .3s ease-in;
+  transition: all .3s ease-in;
+  color: var(--color-lineas);
+}
+
+.container-form .message button:hover {
+  /* Cambio de color */
+  background-color: var(--Color-hover);
+}
+
+.container-form .message p {
+  /* Aviso de invitado */
+  padding-top: 2em;
+}
+
+.container-form .formulario {
+  background-color: var(--color-formulario);
+  width: 400px;
+  padding: 1rem;
+  margin: 2rem;
+  margin-top: 5em;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.container-form .formulario a {
+  color: #d6d6d6;
+  text-decoration: none;
+}
+
+.container-form .formulario .create-account {
+  /* Separado de formulario */
+  padding: 2.7rem 0;
+  font-size: 1.7rem;
+}
+
+.container-form .formulario .iconos {
+  /* Tamaño de imagen */
+  width: 50px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  margin: auto;
+}
+
+.container-form .formulario #checkid {
+  width: 15px;
+  display: inline;
+}
+
+.container-form .formulario .cuenta-gratis {
+  /* Separado */
+  padding: 2rem 0;
+}
+
+.container-form .formulario input {
+  /* Diseño formulario */
+  width: 70%;
+  display: block;
+  margin: auto;
+  margin-bottom: 2rem;
+  background-color: transparent;
+  border: none;
+  border-bottom: var(--color-lineas) thin solid;
+  text-align: center;
+  outline: none;
+  padding: .2rem 0;
+  font-size: .9rem;
+  color: var(--color-lineas);
+}
+
+.container-form .formulario input[type="button"] {
+  /* Diseño boton/formulario */
+  width: 60%;
+  margin: auto;
+  border: solid thin var(--color-lineas);
+  padding: .7rem;
+  border-radius: 2rem;
+  background-color: var(--color-lineas);
+  font-weight: 600;
+  margin-top: 3rem;
+  font-size: .8rem;
+  cursor: pointer;
+  color: #222;
+}
+
+@media screen and (max-width: 1024px) {
+  .container-form .formulario input[type="button"] {
+    margin: 1rem auto;
+  }
+}
+
+.sign-in {
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.button-a-style {
+  text-decoration: none;
+}
+
+.sign-in.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sign-up.active {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.Link-change-1 {
+  display: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .Link-change-1 {
+    display: inline;
+  }
+}
+
+.Link-change-2 {
+  display: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .Link-change-2 {
+    display: inline;
+  }
+}
+
+/* Div para almacenar la respuesta de ajax */
+
+.mainChange {
+  position: absolute;
+  display: none;
+  background-color: var(--color-formulario);
+  border-radius: 1em;
+  font-size: 0.6em;
+  padding: 1em;
+  text-align: center;
+  justify-content: center;
+  transition: all 0.2s 0.2s;
+}
